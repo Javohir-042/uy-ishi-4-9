@@ -1,0 +1,721 @@
+{
+	"info": {
+		"_postman_id": "a468302b-68a2-4f65-a900-4f8fdac21835",
+		"name": "uy ishi 9",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "46116029",
+		"_collection_link": "https://javohir-4734146.postman.co/workspace/Javohir's-Workspace~2422f181-7f95-4401-8e69-9a121b3983f3/collection/46116029-a468302b-68a2-4f65-a900-4f8fdac21835?action=share&source=collection_link&creator=46116029"
+	},
+	"item": [
+		{
+			"name": "user",
+			"item": [
+				{
+					"name": "post",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"fullName\":\"Azizbek Xayrullayev\",\n    \"email\":\"Azizbek123@gmail.com\",\n    \"password\":\"Azizbek_123\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/api/user/",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"user",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"fullName\":\"Azizbek Xayrullayev\",\n    \"email\":\"Azizbek123@gmail.com\",\n    \"password\":\"Azizbek_123\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/api/user/",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"user",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"fullName\":\"Azizbek Xayrullayev\",\n    \"email\":\"Azizbek123@gmail.com\",\n    \"password\":\"Azizbek_123\"\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/api/user/68b0669b4037ba36e5f170f9",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"user",
+								"68b0669b4037ba36e5f170f9"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "patch",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"fullName\":\"Adham Rashidov\",\n    \"email\":\"Adham123@gmail.com\",\n    \"password\":\"Adham_1234\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/api/user/68b0673f4037ba36e5f170fb",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"user",
+								"68b0673f4037ba36e5f170fb"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"fullName\":\"Adham Rashidov\",\n    \"email\":\"Adham123@gmail.com\",\n    \"password\":\"Adham_1234\"\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/api/user/68b0673f4037ba36e5f170fb",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"user",
+								"68b0673f4037ba36e5f170fb"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "categories",
+			"item": [
+				{
+					"name": "poat",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\":\"BMW M8\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/api/categories/",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"categories",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\":\"BMW M8\"\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/api/categories/",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"categories",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\":\"BMW M8\"\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/api/categories/68b06a64e5503b2fd4dc45ac",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"categories",
+								"68b06a64e5503b2fd4dc45ac"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\":\"BMW M5\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/api/categories/68b06a64e5503b2fd4dc45ac",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"categories",
+								"68b06a64e5503b2fd4dc45ac"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\":\"BMW M8\"\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/api/categories/68b06aaee5503b2fd4dc45bb",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"categories",
+								"68b06aaee5503b2fd4dc45bb"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Book",
+			"item": [
+				{
+					"name": "New Request",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\":\"Otgan kunlar\",\n    \"author\":\"Abdulla qodriy\",\n    \"price\":100000,\n    \"categoryId\": \"68b06aaee5503b2fd4dc45bb\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/api/books/",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"books",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\":\"Otgan kunlar\",\n    \"author\":\"Abdulla qodriy\",\n    \"price\":100000,\n    \"categoryId\": \"68b06aaee5503b2fd4dc45bb\"\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/api/books/",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"books",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\":\"Otgan kunlar\",\n    \"author\":\"Abdulla qodriy\",\n    \"price\":100000,\n    \"categoryId\": \"68b06aaee5503b2fd4dc45bb\"\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/api/books/68b06e0d320f3d79c0c460ee",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"books",
+								"68b06e0d320f3d79c0c460ee"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\":\"Otgan\",\n    \"author\":\"Abdulla qodriy1\",\n    \"price\":200000,\n    \"categoryId\": \"68b06aaee5503b2fd4dc45bb\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/api/books/68b06b92e5503b2fd4dc45c5",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"books",
+								"68b06b92e5503b2fd4dc45c5"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\":\"Otgan\",\n    \"author\":\"Abdulla qodriy1\",\n    \"price\":200000,\n    \"categoryId\": \"68b06aaee5503b2fd4dc45bb\"\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/api/books/68b06b92e5503b2fd4dc45c5",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"books",
+								"68b06b92e5503b2fd4dc45c5"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "orders",
+			"item": [
+				{
+					"name": "post",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"userId\": \"68b0669b4037ba36e5f170f9\",\n    \"bookId\": \"68b06e0d320f3d79c0c460ee\",\n    \"quantity\": 10\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/api/orders/",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"orders",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"userId\": \"68b0669b4037ba36e5f170f9\",\n    \"bookId\": \"68b06e0d320f3d79c0c460ee\",\n    \"quantity\": 10\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/api/orders/",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"orders",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"userId\": \"68b0669b4037ba36e5f170f9\",\n    \"bookId\": \"68b06e0d320f3d79c0c460ee\",\n    \"quantity\": 10\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/api/orders/68b06eda320f3d79c0c460fd",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"orders",
+								"68b06eda320f3d79c0c460fd"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"userId\": \"68b067a84037ba36e5f170fd\",\n    \"bookId\": \"68b06e0d320f3d79c0c460ee\",\n    \"quantity\": 12\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/api/orders/68b06eda320f3d79c0c460fd",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"orders",
+								"68b06eda320f3d79c0c460fd"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"userId\": \"68b067a84037ba36e5f170fd\",\n    \"bookId\": \"68b06e0d320f3d79c0c460ee\",\n    \"quantity\": 12\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/api/orders/68b06eda320f3d79c0c460fd",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"orders",
+								"68b06eda320f3d79c0c460fd"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "review",
+			"item": [
+				{
+					"name": "post",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"userId\": \"68b0669b4037ba36e5f170f9\",\n    \"bookId\": \"68b06e0d320f3d79c0c460ee\",\n    \"rating\": 5\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/api/reviews/",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"reviews",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"userId\": \"68b0669b4037ba36e5f170f9\",\n    \"bookId\": \"68b06e0d320f3d79c0c460ee\",\n    \"rating\": 5\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/api/reviews/",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"reviews",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"userId\": \"68b0669b4037ba36e5f170f9\",\n    \"bookId\": \"68b06e0d320f3d79c0c460ee\",\n    \"rating\": 5\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/api/reviews/68b06fc8320f3d79c0c4610b",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"reviews",
+								"68b06fc8320f3d79c0c4610b"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "patch",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"userId\": \"68b0669b4037ba36e5f170f9\",\n    \"bookId\": \"68b06e0d320f3d79c0c460ee\",\n    \"rating\": 5\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/api/reviews/68b06fc8320f3d79c0c4610b",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"reviews",
+								"68b06fc8320f3d79c0c4610b"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"userId\": \"68b0669b4037ba36e5f170f9\",\n    \"bookId\": \"68b06e0d320f3d79c0c460ee\",\n    \"rating\": 5\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/api/reviews/68b06fc8320f3d79c0c4610b",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"reviews",
+								"68b06fc8320f3d79c0c4610b"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
